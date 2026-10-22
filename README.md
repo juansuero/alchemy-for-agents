@@ -1,5 +1,7 @@
 # Useful Irrationality
 
+![Useful Irrationality. Practical AI skills for reframing problems and reviewing decisions.](assets/github-banner.jpg)
+
 Practical AI skills for reframing problems, reviewing decisions, and testing unconventional ideas.
 
 A personal project by **Juan Suero**, developed from my reading notes and reflections on *Alchemy* by Rory Sutherland. The skills turn selected ideas into workflows you can use with your own briefs, offers, processes, and product experiences.

@@ -41,11 +41,32 @@ Public directory distribution uses the platform's plugin ZIP submission/review f
 Plugin Creator can assist with packaging/import in supported environments, but this workspace does not require it or claim it is connected. Do not add a needless MCP service solely to transport these instructions.
 
 ## 5. Updating
-1. Edit the source SKILL.md files and canonical `library/` references / `examples/`.
-2. Run `python tools/build.py`, `python tools/validate.py`, and the unit tests.
-3. Re-run relevant behavioural evaluation cases in fresh sessions.
-4. Increment the root plugin version and rebuild ZIPs with `python tools/build.py --zip`.
-5. Refresh/reinstall the local plugin and verify the observed version. Do not assume the host reads your live source folder rather than a copied/cache version.
+The installed local plugin uses a cached copy. Editing this repository or pushing to GitHub does not update that installed copy.
+
+1. Edit the source SKILL.md files and canonical `library/` references or `examples/`.
+2. Set a higher `version` in `plugins/useful-irrationality/plugin.json`. For example, use `0.1.1` for a correction to `0.1.0`, or `0.2.0` for a larger addition. Preserve the plugin name and marketplace name.
+3. From the repository root, rebuild and run the tests. On Windows, use `py` instead of `python` if needed.
+
+```bash
+python tools/build.py --zip
+python -m unittest discover -s tests -v
+```
+
+4. Re-run the affected behavioural evaluation cases in fresh sessions. Structural tests do not establish review quality.
+5. Refresh the local installation and inspect the installed version.
+
+```bash
+codex plugin add useful-irrationality@useful-irrationality-local --json
+codex plugin list --marketplace useful-irrationality-local --json
+```
+
+6. Restart Codex if the new version has not appeared, then test the affected skill in a new conversation.
+
+Commit and push the reviewed source when you want to share it on GitHub. This is separate from refreshing your local installation. If changes were made on another computer, first pull them into this checkout with `git pull --ff-only` and resolve any local changes before proceeding.
+
+The current marketplace source is a local directory. `codex plugin marketplace upgrade` refreshes Git-backed marketplace snapshots; it does not pull this local checkout. If you later register this marketplace directly from Git, refresh that source before reinstalling.
+
+Repository artwork in `assets/` does not change the runtime plugin. Editing only the GitHub banner does not require a plugin version bump or reinstallation. See [artwork files](../assets/README.md).
 
 For standalone skills, the safe installer deliberately refuses to overwrite changed existing directories. Preserve any edits, move only the six relevant existing directories out of the discovered skill location, and then run the preview and `--apply` again. Do not wipe `.agents/skills`, which can contain unrelated skills. The installer is idempotent for byte-identical copies.
 

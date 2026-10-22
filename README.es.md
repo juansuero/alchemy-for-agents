@@ -1,5 +1,7 @@
 # Useful Irrationality
 
+![Useful Irrationality. Skills de IA para reformular problemas y revisar decisiones.](assets/github-banner.jpg)
+
 Skills de IA para reformular problemas, revisar decisiones y poner a prueba ideas poco convencionales.
 
 Un proyecto personal de **Juan Suero**, desarrollado a partir de mis notas y reflexiones al leer *Alchemy*, de Rory Sutherland. Convierte algunas ideas de esa lectura en herramientas prácticas para trabajar con tus propias propuestas, procesos y experiencias de uso.

@@ -66,7 +66,7 @@ Commit and push the reviewed source when you want to share it on GitHub. This is
 
 The current marketplace source is a local directory. `codex plugin marketplace upgrade` refreshes Git-backed marketplace snapshots; it does not pull this local checkout. If you later register this marketplace directly from Git, refresh that source before reinstalling.
 
-Repository artwork in `assets/` does not change the runtime plugin. Editing only the GitHub banner does not require a plugin version bump or reinstallation. See [artwork files](../assets/README.md).
+The build copies `assets/logo.png` into the runtime plugin for its listing and composer icon. Changing the logo requires a plugin version bump, rebuild, and installation refresh. Editing only the GitHub banner does not require a plugin version bump or reinstallation. See [artwork files](../assets/README.md).
 
 For standalone skills, the safe installer deliberately refuses to overwrite changed existing directories. Preserve any edits, move only the six relevant existing directories out of the discovered skill location, and then run the preview and `--apply` again. Do not wipe `.agents/skills`, which can contain unrelated skills. The installer is idempotent for byte-identical copies.
 

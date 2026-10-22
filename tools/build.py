@@ -19,6 +19,8 @@ def build(root:Path=ROOT)->None:
             if p.name not in expected: raise ValueError(f'Unexpected generated file; inspect before rebuilding: {p}')
         for name in refs: shutil.copyfile(root/'library'/name,target/name)
         shutil.copyfile(root/'examples'/f'{skill}.md',target/'worked-example.md')
+    assets=root/'plugins/useful-irrationality/assets';assets.mkdir(exist_ok=True)
+    shutil.copyfile(root/'assets/logo.png',assets/'logo.png')
 
 def write_zip(destination:Path, paths:list[tuple[Path,str]])->None:
     with zipfile.ZipFile(destination,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:

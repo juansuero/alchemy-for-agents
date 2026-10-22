@@ -44,8 +44,14 @@ def validate(root: Path=ROOT) -> dict:
         manifest=json.loads((plugin/'plugin.json').read_text(encoding='utf-8'))
         check(manifest.get('$schema')=='https://agent-plugins.org/schemas/1.0.0/plugin.schema.json','Portable schema URI')
         check(manifest.get('name')=='useful-irrationality','Plugin identity')
-        subtitle=manifest['extensions']['com.openai']['interface']['shortDescription']
+        interface=manifest['extensions']['com.openai']['interface']
+        subtitle=interface['shortDescription']
         check(isinstance(subtitle,str) and bool(subtitle.strip()) and len(subtitle)<=30,'Plugin shortDescription must contain 1 to 30 characters')
+        for field in ('logo','composerIcon'):
+            check(interface.get(field)=='./assets/logo.png',f'Plugin {field} must reference ./assets/logo.png')
+        logo=plugin/'assets/logo.png'
+        check(logo.is_file(),'Missing plugin logo')
+        if logo.is_file(): check(logo.read_bytes()==(root/'assets/logo.png').read_bytes(),'Stale plugin logo; run build.py')
         check(bool(re.fullmatch(r'\d+\.\d+\.\d+',manifest.get('version',''))),'Version must use x.y.z')
         check('mcpServers' not in manifest and 'hooks' not in manifest,'Unexpected runtime components')
         check(not (plugin/'.codex-plugin').exists(),'Do not maintain a second competing manifest')
@@ -83,7 +89,7 @@ def validate(root: Path=ROOT) -> dict:
         for p in plugin.rglob('*'):
             check(not p.is_symlink(),'No symlinks allowed in portable package')
             if p.is_file():
-                check(p.suffix in {'.md','.json'} or p==plugin/'LICENSE',f'Unexpected runtime file: {p.name}')
+                check(p.suffix in {'.md','.json'} or p in {plugin/'LICENSE',logo},f'Unexpected runtime file: {p.name}')
                 check(not re.match(r'^\d\d-(Part|Introduction|Preliminares|Conclusion)',p.name),'Raw book chapter found')
                 check('hooks' not in p.parts and p.name not in {'mcp.json','.mcp.json','.app.json','.env'},'Unexpected integration/secret file')
         cases=[json.loads(x) for x in (root/'evals/cases.jsonl').read_text(encoding='utf-8').splitlines() if x.strip()]

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-10-22
+
+- Use the existing project logo as the plugin listing and composer icon.
+- Bundle the canonical PNG through the build and check icon paths and byte synchronization.
+- Add icon validation, build repair, and ZIP regression coverage. Codex icon display remains unverified.
+
 ## 0.1.0 - 2026-10-22
 
 - First personal release candidate under the name Useful Irrationality, by Juan Suero.

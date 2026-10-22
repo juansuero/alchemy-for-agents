@@ -1,5 +1,5 @@
 # Useful Irrationality — runtime plugin
-Version 0.1.0. Six advisory workflows informed by Rory Sutherland's *Alchemy*:
+Version 0.1.1. Six advisory workflows informed by Rory Sutherland's *Alchemy*:
 
 | Skill | Purpose |
 |---|---|

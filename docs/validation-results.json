@@ -8,12 +8,12 @@
     ],
     "skills": 6,
     "evaluation_cases": 30,
-    "runtime_files": 52,
-    "version": "0.1.0"
+    "runtime_files": 53,
+    "version": "0.1.1"
   },
   "unit_tests": {
-    "run": 17,
-    "passed": 17,
+    "run": 18,
+    "passed": 18,
     "failed": 0,
     "environment": {
       "python": "3.13.1",
@@ -22,5 +22,6 @@
   },
   "behavioural_evaluations": "not_run",
   "user_host_installation": "not_verified",
+  "codex_icon_display": "not_verified",
   "official_import_validation": "not_run"
 }

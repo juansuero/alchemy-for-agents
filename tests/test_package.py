@@ -72,6 +72,10 @@ class PackageTests(unittest.TestCase):
             with zipfile.ZipFile(plugin) as z:
                 self.assertIn('plugin.json',z.namelist());self.assertEqual(sum(n.endswith('/SKILL.md') for n in z.namelist()),6)
                 self.assertIn('LICENSE',z.namelist())
+                interface=json.loads(z.read('plugin.json'))['extensions']['com.openai']['interface']
+                for field in ('logo','composerIcon'):
+                    self.assertEqual(interface[field],'./assets/logo.png')
+                    self.assertEqual(z.read(interface[field][2:]),(copy/'assets/logo.png').read_bytes())
                 self.assertFalse(any(n.endswith('.py') or n.startswith('evals/') for n in z.namelist()))
                 self.assertIsNone(z.testzip())
             with zipfile.ZipFile(workspace) as z:
@@ -98,5 +102,27 @@ class PackageTests(unittest.TestCase):
                 result=validate(copy)
                 errors=[error for error in result['errors'] if 'shortDescription' in error]
                 self.assertEqual(not errors,expected,result['errors'])
+
+    def test_18_plugin_icon_validation_and_build_repair(self):
+        with tempfile.TemporaryDirectory() as t:
+            copy=Path(t)/'workspace';shutil.copytree(ROOT,copy,ignore=shutil.ignore_patterns('dist','__pycache__'))
+            plugin=copy/'plugins/useful-irrationality';logo=plugin/'assets/logo.png'
+            for content,error in [(None,'Missing plugin logo'),(b'stale','Stale plugin logo; run build.py')]:
+                with self.subTest(content=content):
+                    if content is None:logo.unlink()
+                    else:logo.write_bytes(content)
+                    self.assertIn(error,validate(copy)['errors'])
+                    build(copy);self.assertTrue(validate(copy)['ok'])
+            path=plugin/'plugin.json';manifest=json.loads(path.read_text())
+            interface=manifest['extensions']['com.openai']['interface']
+            for field in ('logo','composerIcon'):
+                for value in (None,'../assets/logo.png','./assets/other.png'):
+                    with self.subTest(field=field,value=value):
+                        interface[field]=value;path.write_text(json.dumps(manifest))
+                        self.assertIn(f'Plugin {field} must reference ./assets/logo.png',validate(copy)['errors'])
+                interface[field]='./assets/logo.png'
+            path.write_text(json.dumps(manifest))
+            (plugin/'assets/extra.png').write_bytes(logo.read_bytes())
+            self.assertIn('Unexpected runtime file: extra.png',validate(copy)['errors'])
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,50 @@
+{
+  "reframe-brief": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "framing.md",
+    "decisions.md",
+    "hidden-functions.md"
+  ],
+  "audit-automation": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "hidden-functions.md",
+    "decisions.md",
+    "experience.md"
+  ],
+  "review-offer": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "offers.md",
+    "hidden-functions.md",
+    "behaviour-choice.md"
+  ],
+  "review-experience": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "experience.md",
+    "behaviour-choice.md",
+    "offers.md"
+  ],
+  "design-experiment": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "experiments.md",
+    "decisions.md",
+    "framing.md"
+  ],
+  "review-decisions": [
+    "common.md",
+    "evidence-limits.md",
+    "source-index.md",
+    "decisions.md",
+    "experiments.md",
+    "hidden-functions.md"
+  ]
+}

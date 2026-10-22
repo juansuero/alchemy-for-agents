@@ -1,0 +1,2 @@
+# Fictional complete excerpt
+Piloto de clasificación de facturas: una carpeta, dos tipos de documento y revisión humana antes de archivar. 600 € de instalación; sin cuota recurrente en este piloto. Se trabaja con copias facilitadas para la prueba. No se modifica producción. Entregamos resultados por caso y límites detectados. La ampliación se decide después y se presupuesta por separado. No se han medido resultados todavía.

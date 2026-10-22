@@ -1,0 +1,17 @@
+{
+  "name": "useful-irrationality-local",
+  "plugins": [
+    {
+      "name": "useful-irrationality",
+      "source": {
+        "source": "local",
+        "path": "./plugins/useful-irrationality"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

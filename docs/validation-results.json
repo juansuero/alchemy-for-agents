@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-22",
+  "structural": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "No host installation or model-behaviour evaluation is implied by these structural checks."
+    ],
+    "skills": 6,
+    "evaluation_cases": 30,
+    "runtime_files": 52,
+    "version": "0.1.0"
+  },
+  "unit_tests": {
+    "run": 17,
+    "passed": 17,
+    "failed": 0,
+    "environment": {
+      "python": "3.13.1",
+      "os": "Windows"
+    }
+  },
+  "behavioural_evaluations": "not_run",
+  "user_host_installation": "not_verified",
+  "official_import_validation": "not_run"
+}

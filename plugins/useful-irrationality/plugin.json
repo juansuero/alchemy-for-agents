@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "useful-irrationality",
+  "version": "0.1.0",
+  "description": "A personal collection of six practical AI skills for reframing problems, reviewing decisions and testing ideas, inspired by Alchemy by Rory Sutherland.",
+  "author": {
+    "name": "Juan Suero"
+  },
+  "keywords": [
+    "decision-review",
+    "behavioural-design",
+    "automation",
+    "multilingual"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Useful Irrationality",
+        "shortDescription": "Rethink problems and decisions",
+        "developerName": "Juan Suero",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Review this offer for unclear scope, buyer risk and truthful improvements.",
+          "Revisa este flujo: qué entiende el usuario, qué puede fallar y qué cambio probarías."
+        ]
+      }
+    }
+  },
+  "repository": "https://github.com/juansuero/useful-irrationality",
+  "license": "MIT"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "BP",
+    "section": "Preliminary material"
+  },
+  {
+    "source_id": "BI",
+    "section": "Introduction"
+  },
+  {
+    "source_id": "B01",
+    "section": "Part 1"
+  },
+  {
+    "source_id": "B02",
+    "section": "Part 2"
+  },
+  {
+    "source_id": "B03",
+    "section": "Part 3"
+  },
+  {
+    "source_id": "B04",
+    "section": "Part 4"
+  },
+  {
+    "source_id": "B05",
+    "section": "Part 5"
+  },
+  {
+    "source_id": "B06",
+    "section": "Part 6"
+  },
+  {
+    "source_id": "B07",
+    "section": "Part 7"
+  },
+  {
+    "source_id": "BC",
+    "section": "Conclusion"
+  }
+]

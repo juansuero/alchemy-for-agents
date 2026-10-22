@@ -21,7 +21,8 @@
     }
   },
   "behavioural_evaluations": "not_run",
-  "user_host_installation": "not_verified",
+  "user_host_installation": "local_codex_verified",
+  "installed_version": "0.1.1",
   "codex_icon_display": "not_verified",
   "official_import_validation": "not_run"
 }

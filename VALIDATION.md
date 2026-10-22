@@ -1,6 +1,6 @@
 # Validation status for version 0.1.1
 
-Executed locally on 22 October 2026 with Python 3.13.1 on Windows. This report covers local checks. Account installation remains unverified.
+Executed locally on 22 October 2026 with Python 3.13.1 on Windows. Local Codex installation and asset readback are verified. Account upload remains unverified.
 
 ## Executed checks
 
@@ -10,6 +10,7 @@ Executed locally on 22 October 2026 with Python 3.13.1 on Windows. This report c
 - Local Markdown links and marketplace resolution are checked.
 - Manifest subtitle validation rejects blank, nonstring, and overlength values. A 30-character subtitle is accepted.
 - Both manifest icon paths reference the bundled logo, which matches `assets/logo.png` byte for byte. Tests reject missing or stale copies, incorrect paths, and extra PNG files. The build repairs missing or stale copies.
+- Codex CLI reports version 0.1.1 installed and enabled. Both icon paths and the PNG bytes in its installed cache match the source package.
 - The local installer dry run lists six skills without writing the destination.
 - Installer tests use temporary folders. They cover installation, repeat installation, and aborting on conflicting files before other writes.
 - Plugin and workspace ZIP roots and integrity pass. The plugin archive includes its LICENSE and logo, resolves both manifest icon paths, and excludes development tools and test fixtures.
@@ -29,7 +30,7 @@ MIT covers original project material. The license grants no rights to the book o
 
 - Automatic skill activation in English or Spanish has not been tested in a fresh host session.
 - The 30 behavioural evaluation inputs remain `not_run`. No improvement in decision quality is claimed.
-- Installation in Codex or a ChatGPT account has not been verified.
+- Upload or installation through a ChatGPT account has not been verified.
 - Icon display in Codex has not been visually checked.
 - Official importer or schema-service validation has not run.
 - macOS and Linux execution has not been tested for this candidate.

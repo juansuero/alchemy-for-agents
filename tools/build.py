@@ -12,14 +12,14 @@ ROOT=Path(__file__).resolve().parents[1]
 def build(root:Path=ROOT)->None:
     mapping=json.loads((root/'config/reference-map.json').read_text())
     for skill,refs in mapping.items():
-        target=root/'plugins/useful-irrationality/skills'/skill/'references'
+        target=root/'plugins/alchemy-for-codex/skills'/skill/'references'
         target.mkdir(parents=True,exist_ok=True)
         expected=set(refs)|{'worked-example.md'}
         for p in target.iterdir():
             if p.name not in expected: raise ValueError(f'Unexpected generated file; inspect before rebuilding: {p}')
         for name in refs: shutil.copyfile(root/'library'/name,target/name)
         shutil.copyfile(root/'examples'/f'{skill}.md',target/'worked-example.md')
-    assets=root/'plugins/useful-irrationality/assets';assets.mkdir(exist_ok=True)
+    assets=root/'plugins/alchemy-for-codex/assets';assets.mkdir(exist_ok=True)
     shutil.copyfile(root/'assets/logo.png',assets/'logo.png')
 
 def write_zip(destination:Path, paths:list[tuple[Path,str]])->None:
@@ -30,11 +30,11 @@ def write_zip(destination:Path, paths:list[tuple[Path,str]])->None:
             z.writestr(zi,source.read_bytes())
 
 def make_archives(root:Path=ROOT)->list[Path]:
-    plugin=root/'plugins/useful-irrationality'
+    plugin=root/'plugins/alchemy-for-codex'
     version=json.loads((plugin/'plugin.json').read_text())['version']
     dist=root/'dist';dist.mkdir(exist_ok=True)
-    plugin_zip=dist/f'useful-irrationality-plugin-v{version}.zip'
-    repo_zip=dist/f'useful-irrationality-workspace-v{version}.zip'
+    plugin_zip=dist/f'alchemy-for-codex-plugin-v{version}.zip'
+    repo_zip=dist/f'alchemy-for-codex-workspace-v{version}.zip'
     write_zip(plugin_zip,[(p,p.relative_to(plugin).as_posix()) for p in plugin.rglob('*') if p.is_file()])
     ignored={'dist','.git','__pycache__','.venv','private'}
     paths=[]

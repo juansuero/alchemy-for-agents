@@ -1,6 +1,6 @@
 # Maintaining this repository
 This repository builds a skills-only review plugin. Do not apply its business reviews to every code maintenance task.
-- Edit the six SKILL.md files under plugins/useful-irrationality/skills/.
+- Edit the six SKILL.md files under plugins/alchemy-for-codex/skills/.
 - Shared references are authored in library/; per-skill references are generated. Edit the canonical file, then run python tools/build.py.
 - Worked examples are authored in examples/ and copied by build.py.
 - Run python tools/validate.py and python -m unittest discover -s tests -v after changes.

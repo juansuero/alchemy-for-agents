@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "useful-irrationality",
-  "version": "0.1.1",
-  "description": "A personal collection of six practical AI skills for reframing problems, reviewing decisions and testing ideas, inspired by Alchemy by Rory Sutherland.",
+  "name": "alchemy-for-codex",
+  "version": "0.2.0",
+  "description": "An independent collection of six Codex skills based entirely on ideas from Rory Sutherland's Alchemy, with original workflows, examples and safeguards.",
   "author": {
     "name": "Juan Suero"
   },
@@ -15,8 +15,8 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Useful Irrationality",
-        "shortDescription": "Rethink problems and decisions",
+        "displayName": "Alchemy for Codex",
+        "shortDescription": "Alchemy-based AI skills",
         "developerName": "Juan Suero",
         "category": "Productivity",
         "logo": "./assets/logo.png",
@@ -28,6 +28,6 @@
       }
     }
   },
-  "repository": "https://github.com/juansuero/useful-irrationality",
+  "repository": "https://github.com/juansuero/alchemy-for-codex",
   "license": "MIT"
 }

@@ -1,6 +1,6 @@
 # Attribution and third-party rights
 
-Useful Irrationality is a personal project by Juan Suero, inspired by his reading and notes on *Alchemy* by Rory Sutherland (2019).
+Alchemy for Codex is an independent personal project by Juan Suero. Its sole conceptual source is Rory Sutherland's *Alchemy* (2019); the workflows, safeguards, software and examples are original applications by Juan Suero.
 
 The workflows, software, examples, and commentary are offered under the MIT license in LICENSE. References contain concise summaries and applications with source attribution. They distinguish the book's arguments and reported anecdotes from hypotheses and project evidence.
 

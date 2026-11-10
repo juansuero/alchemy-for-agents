@@ -39,11 +39,11 @@ def validate(root: Path=ROOT) -> dict:
     errors=[];warnings=[]
     def check(condition: bool,message: str):
         if not condition: errors.append(message)
-    plugin=root/'plugins/useful-irrationality'
+    plugin=root/'plugins/alchemy-for-codex'
     try:
         manifest=json.loads((plugin/'plugin.json').read_text(encoding='utf-8'))
         check(manifest.get('$schema')=='https://agent-plugins.org/schemas/1.0.0/plugin.schema.json','Portable schema URI')
-        check(manifest.get('name')=='useful-irrationality','Plugin identity')
+        check(manifest.get('name')=='alchemy-for-codex','Plugin identity')
         interface=manifest['extensions']['com.openai']['interface']
         subtitle=interface['shortDescription']
         check(isinstance(subtitle,str) and bool(subtitle.strip()) and len(subtitle)<=30,'Plugin shortDescription must contain 1 to 30 characters')

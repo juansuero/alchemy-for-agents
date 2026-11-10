@@ -1,6 +1,8 @@
-# Validation status for version 0.1.1
+# Validation status for version 0.2.0
 
-Executed locally on 22 October 2026 with Python 3.13.1 on Windows. Local Codex installation and asset readback are verified. Account upload remains unverified.
+This release changes the plugin identity, package paths, descriptions and banner. Its validation suite has not been rerun. All executed checks below refer to version 0.1.1 and must not be treated as verification of version 0.2.0.
+
+The historical checks below were executed on 22 October 2026 against version 0.1.1 with Python 3.13.1 on Windows. They do not cover the 0.2.0 identity and packaging changes. The previous local installation result does not verify the renamed plugin.
 
 ## Executed checks
 

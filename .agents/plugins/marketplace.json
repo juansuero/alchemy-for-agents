@@ -2,10 +2,10 @@
   "name": "useful-irrationality-local",
   "plugins": [
     {
-      "name": "useful-irrationality",
+      "name": "alchemy-for-codex",
       "source": {
         "source": "local",
-        "path": "./plugins/useful-irrationality"
+        "path": "./plugins/alchemy-for-codex"
       },
       "policy": {
         "installation": "AVAILABLE",

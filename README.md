@@ -1,10 +1,10 @@
-# Useful Irrationality
+# Alchemy for Codex
 
-![Useful Irrationality. Practical AI skills for reframing problems and reviewing decisions.](assets/github-banner.jpg)
+![Alchemy for Codex. Independent AI skills based on Rory Sutherland's book Alchemy. A personal project by Juan Suero.](assets/github-banner.jpg)
 
-Practical AI skills for reframing problems, reviewing decisions, and testing unconventional ideas.
+An independent Codex toolkit based entirely on ideas in Rory Sutherland's *Alchemy* (2019).
 
-A personal project by **Juan Suero**, developed from my reading notes and reflections on *Alchemy* by Rory Sutherland. The skills turn selected ideas into workflows you can use with your own briefs, offers, processes, and product experiences.
+The six workflows, safeguards, and examples are my applications of the book's ideas. They are not the book's text or an official product by Rory Sutherland.
 
 Instructions are in English. Reviews follow your requested language. [Lee la presentación en español](README.es.md).
 
@@ -31,11 +31,11 @@ preserve the actual price and scope, and suggest only material improvements.
 Do not send or change anything.
 ```
 
-The six skill folders can be installed locally in Codex. The portable plugin is in `plugins/useful-irrationality/`. See [installation and distribution](docs/INSTALL.md) for the separate plugin route. Enable one copy of each skill.
+The six skill folders can be installed locally in Codex. The portable plugin is in `plugins/alchemy-for-codex/`. See [installation and distribution](docs/INSTALL.md) for the separate plugin route. Enable one copy of each skill.
 
 ## How the project works
 
-- `plugins/useful-irrationality/skills/` contains the six workflows.
+- `plugins/alchemy-for-codex/skills/` contains the six workflows.
 - `library/` contains the canonical reference notes. The build copies selected notes into each skill so it is self-contained.
 - `examples/` contains six fictional worked examples in Spanish.
 - `evals/` contains 30 evaluation inputs with explicit `not_run` status.
@@ -61,7 +61,7 @@ Read [AGENTS.md](AGENTS.md) before editing. Change canonical notes and examples,
 
 ## Inspiration and license
 
-*Alchemy* prompted the questions behind this project. Its anecdotes are attributed as arguments or reported examples. The workflows, safeguards, and fictional applications are project material. They distinguish supplied facts, book claims, hypotheses, and observed results.
+The ideas in *Alchemy* are the sole conceptual source for this toolkit. The workflows, safeguards, and fictional applications are my own adaptations. They distinguish supplied facts, book claims, hypotheses, and observed results.
 
 This is an independent personal project with no affiliation or endorsement from Rory Sutherland, his publishers, or OpenAI. The book itself, its cover, and its illustrations are not included. The notes are not a substitute for the book or an independent research review.
 

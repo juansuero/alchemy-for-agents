@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 - 2026-11-10
+
+- Rename the project and Codex plugin to Alchemy for Codex to identify the book as its sole conceptual source.
+- Clarify that workflows, safeguards, software and examples are Juan Suero's original applications, not book text or an official product.
+- Refresh the GitHub banner and plugin metadata; retain the existing logo symbol.
+- Rename the local plugin identifier and package path; keep the marketplace slug stable for compatibility.
+
 ## 0.1.1 - 2026-10-22
 
 - Use the existing project logo as the plugin listing and composer icon.

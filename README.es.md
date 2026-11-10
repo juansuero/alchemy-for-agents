@@ -1,10 +1,10 @@
-# Useful Irrationality
+# Alchemy for Codex
 
-![Useful Irrationality. Skills de IA para reformular problemas y revisar decisiones.](assets/github-banner.jpg)
+![Alchemy for Codex. Skills de IA independientes basadas en el libro Alchemy, de Rory Sutherland. Proyecto personal de Juan Suero.](assets/github-banner.jpg)
 
-Skills de IA para reformular problemas, revisar decisiones y poner a prueba ideas poco convencionales.
+Un conjunto independiente de skills para Codex basado íntegramente en las ideas de *Alchemy* (2019), de Rory Sutherland.
 
-Un proyecto personal de **Juan Suero**, desarrollado a partir de mis notas y reflexiones al leer *Alchemy*, de Rory Sutherland. Convierte algunas ideas de esa lectura en herramientas prácticas para trabajar con tus propias propuestas, procesos y experiencias de uso.
+Los seis flujos de trabajo, salvaguardas y ejemplos son aplicaciones propias de las ideas del libro. No reproducen su texto ni son un producto oficial de Rory Sutherland.
 
 ## Qué skill usar
 
@@ -41,6 +41,6 @@ Las skills diferencian lo que argumenta el libro, nuestras hipótesis y lo que m
 
 ## Origen y licencia
 
-Proyecto independiente, sin afiliación ni respaldo de Rory Sutherland, sus editoriales u OpenAI. Incluye síntesis breves, aplicaciones y ejemplos propios. No distribuye el libro, su portada ni sus ilustraciones.
+Las ideas de *Alchemy* son la única fuente conceptual de este conjunto de herramientas. Los flujos de trabajo, salvaguardas y ejemplos ficticios son adaptaciones propias. Proyecto independiente, sin afiliación ni respaldo de Rory Sutherland, sus editoriales u OpenAI. No distribuye el libro, su portada ni sus ilustraciones.
 
 El material original del proyecto se ofrece con [licencia MIT](LICENSE). Esa licencia no concede derechos sobre el libro ni sobre otros materiales de terceros. Consulta [NOTICE.md](NOTICE.md) y el [índice de referencias](library/source-index.md).

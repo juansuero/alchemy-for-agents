@@ -1,5 +1,5 @@
-# Useful Irrationality — runtime plugin
-Version 0.1.1. Six advisory workflows informed by Rory Sutherland's *Alchemy*:
+# Alchemy for Codex — runtime plugin
+Version 0.2.0. Six independent Codex workflows based entirely on ideas from Rory Sutherland's *Alchemy*; workflows and examples are original applications, not the book text:
 
 | Skill | Purpose |
 |---|---|

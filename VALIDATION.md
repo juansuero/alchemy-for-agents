@@ -1,6 +1,6 @@
-# Validation status for version 0.2.0
+# Validation status for version 0.3.0
 
-This release changes the plugin identity, package paths, descriptions and banner. Its validation suite has not been rerun. All executed checks below refer to version 0.1.1 and must not be treated as verification of version 0.2.0.
+On 10 November 2026, the structural validator and all 18 unit tests passed for version 0.3.0. Codex CLI installed version 0.3.0; visual icon display and behavioural evaluations remain unverified. The detailed checks below are historical results for version 0.1.1.
 
 The historical checks below were executed on 22 October 2026 against version 0.1.1 with Python 3.13.1 on Windows. They do not cover the 0.2.0 identity and packaging changes. The previous local installation result does not verify the renamed plugin.
 

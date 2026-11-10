@@ -59,7 +59,7 @@ def main():
     if not result['ok']:raise ValueError('Package validation failed; run python tools/validate.py.')
     print('APPLY' if args.apply else 'DRY RUN — no changes')
     print('Target:',target)
-    result=install(ROOT/'plugins/alchemy-for-codex/skills',target,args.apply)
+    result=install(ROOT/'plugins/alchemy-for-agents/skills',target,args.apply)
     for name in result['create']:print(('Installed: ' if args.apply else 'Would install: ')+name)
     for name in result['unchanged']:print('Already identical: '+name)
     print('This is local skill discovery only, not a plugin installation in your ChatGPT account.')

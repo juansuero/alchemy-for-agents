@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-22",
+  "date": "2026-11-10",
   "structural": {
     "ok": true,
     "errors": [],
@@ -9,7 +9,7 @@
     "skills": 6,
     "evaluation_cases": 30,
     "runtime_files": 53,
-    "version": "0.1.1"
+    "version": "0.3.0"
   },
   "unit_tests": {
     "run": 18,
@@ -22,7 +22,7 @@
   },
   "behavioural_evaluations": "not_run",
   "user_host_installation": "local_codex_verified",
-  "installed_version": "0.1.1",
+  "installed_version": "0.3.0",
   "codex_icon_display": "not_verified",
   "official_import_validation": "not_run"
 }

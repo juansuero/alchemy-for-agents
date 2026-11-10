@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "alchemy-for-codex",
-  "version": "0.2.0",
-  "description": "An independent collection of six Codex skills based entirely on ideas from Rory Sutherland's Alchemy, with original workflows, examples and safeguards.",
+  "name": "alchemy-for-agents",
+  "version": "0.3.0",
+  "description": "Independent agent skills based on ideas from Rory Sutherland's Alchemy, with original workflows, examples and safeguards.",
   "author": {
     "name": "Juan Suero"
   },
@@ -15,7 +15,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Alchemy for Codex",
+        "displayName": "Alchemy for Agents",
         "shortDescription": "Alchemy-based AI skills",
         "developerName": "Juan Suero",
         "category": "Productivity",
@@ -28,6 +28,6 @@
       }
     }
   },
-  "repository": "https://github.com/juansuero/alchemy-for-codex",
+  "repository": "https://github.com/juansuero/alchemy-for-agents",
   "license": "MIT"
 }

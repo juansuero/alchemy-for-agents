@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 - 2026-11-10
+
+- Rename the project and plugin to Alchemy for Agents.
+- Update the repository URL, package paths and banner.
+
 ## 0.2.0 - 2026-11-10
 
 - Rename the project and Codex plugin to Alchemy for Codex to identify the book as its sole conceptual source.

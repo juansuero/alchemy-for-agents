@@ -1,4 +1,4 @@
-# Start here — Alchemy for Codex 0.2.0
+# Start here — Alchemy for Agents 0.3.0
 
 The workspace ZIP contains the editable toolkit, local marketplace, tests and installer. The plugin-only ZIP contains the runtime package with `plugin.json` at its root. You normally need **the workspace ZIP** to get started.
 
@@ -7,8 +7,8 @@ Nothing in this download has been installed in your account or computer. Choose 
 ## Route A — start using the six skills in Codex locally
 This is standalone skill installation, not a ChatGPT account plugin. It is the simplest local route and does not depend on a local marketplace appearing in your interface.
 
-1. Extract `alchemy-for-codex-workspace-v0.2.0.zip` into a working folder.
-2. Open a terminal inside its `alchemy-for-codex` folder.
+1. Extract `alchemy-for-agents-workspace-v0.3.0.zip` into a working folder.
+2. Open a terminal inside its `alchemy-for-agents` folder.
 3. Run the validator and preview the copy operation.
 
 **Windows PowerShell (Python launcher):**
@@ -40,14 +40,14 @@ The installer refuses differing existing directories and does not edit `config.t
 **Do not simultaneously enable the plugin copy of these same six skills.** Duplicate names can cause ambiguous discovery. To switch routes, remove only these installed skill copies after keeping any local edits, then enable the plugin.
 
 ## Route B — install the local plugin
-Open this workspace in Codex/Work in the ChatGPT desktop app. The repo marketplace already points at `plugins/alchemy-for-codex`.
+Open this workspace in Codex/Work in the ChatGPT desktop app. The repo marketplace already points at `plugins/alchemy-for-agents`.
 
 Where the documented CLI marketplace command is available, run from the workspace root:
 ```bash
 codex plugin marketplace add .
 ```
 
-Restart/refresh the desktop app, select the local source in the Plugins Directory, and install **Alchemy for Codex**. Adding a marketplace is discovery, not verification that the plugin is enabled. Start a fresh conversation and test a skill. Do not assume `/plugins` in every CLI version exposes the same local-install interface.
+Restart/refresh the desktop app, select the local source in the Plugins Directory, and install **Alchemy for Agents**. Adding a marketplace is discovery, not verification that the plugin is enabled. Start a fresh conversation and test a skill. Do not assume `/plugins` in every CLI version exposes the same local-install interface.
 
 If the local source is not available in your installed surface, use Route A for Codex, or the workspace/public publishing routes described in [INSTALL.md](docs/INSTALL.md). Local files do not automatically sync into a cloud ChatGPT chat or a phone.
 

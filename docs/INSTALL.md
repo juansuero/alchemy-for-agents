@@ -3,7 +3,7 @@
 Documentation checked against OpenAI's official pages on **22 October 2026**; account policies, permissions and surfaces can differ. References: [platform sources](PLATFORM_SOURCES.md). The package is a skills-only portable plugin, not a legacy ChatGPT HTTP plugin and not an MCP server.
 
 ## 1. Understand the two ZIPs
-- Workspace ZIP: edit, test and install locally. It includes `.agents/plugins/marketplace.json` and `plugins/alchemy-for-codex/`.
+- Workspace ZIP: edit, test and install locally. It includes `.agents/plugins/marketplace.json` and `plugins/alchemy-for-agents/`.
 - Plugin ZIP: the runtime payload; `plugin.json` and `skills/` are at the archive root. It excludes development scripts, evaluation fixtures and project-context templates.
 
 The manifest uses the portable Agent Plugins format documented by OpenAI. Only one manifest is maintained. The OpenAI extension contains display metadata, not tools or authentication. The marketplace's `ON_INSTALL` policy comes from the documented catalog format; it does not add an OAuth requirement to this skills-only package.
@@ -11,7 +11,7 @@ The manifest uses the portable Agent Plugins format documented by OpenAI. Only o
 ## 2. Local standalone skills for Codex
 Use the preview-first installer in [START_HERE.md](../START_HERE.md). Python 3.10+ is needed for the helper, not for executing the instruction-only skills. It needs no Python packages and makes no network requests.
 
-Manual alternative: copy each complete directory from `plugins/alchemy-for-codex/skills/` into your user's `.agents/skills/`, or into a project's `.agents/skills/`. Copy the folder, not just SKILL.md, because references must travel with it. Check for existing names first; do not overwrite blindly. Restart or use a fresh session if discovery has not refreshed.
+Manual alternative: copy each complete directory from `plugins/alchemy-for-agents/skills/` into your user's `.agents/skills/`, or into a project's `.agents/skills/`. Copy the folder, not just SKILL.md, because references must travel with it. Check for existing names first; do not overwrite blindly. Restart or use a fresh session if discovery has not refreshed.
 
 This route does not create a plugin listing. It makes six local skills available to Codex. Invoke one explicitly first, then test indirect Spanish activation. Avoid simultaneous plugin and standalone copies.
 
@@ -20,13 +20,13 @@ From this workspace root, the documented authoring command is:
 ```bash
 codex plugin marketplace add .
 ```
-The supplied catalog resolves `./plugins/alchemy-for-codex` relative to the workspace root, not the `.agents/plugins` folder.
+The supplied catalog resolves `./plugins/alchemy-for-agents` relative to the workspace root, not the `.agents/plugins` folder.
 
 Use the local source in the ChatGPT desktop app's Plugins Directory to install/test the package. Refresh/restart the app after changes and verify the installed version. Local-marketplace availability can vary by surface. An installed public plugin and a locally authored package have different distribution paths.
 
 For a trusted project, the documented project-enabled setting is the following. Merge it only into the appropriate existing `.codex/config.toml`; do not replace your configuration:
 ```toml
-[plugins."alchemy-for-codex@useful-irrationality-local"]
+[plugins."alchemy-for-agents@useful-irrationality-local"]
 enabled = true
 ```
 This is optional configuration guidance, not an action taken by this package. Do not use it to bypass workspace installation policy.
@@ -44,7 +44,7 @@ Plugin Creator can assist with packaging/import in supported environments, but t
 The installed local plugin uses a cached copy. Editing this repository or pushing to GitHub does not update that installed copy.
 
 1. Edit the source SKILL.md files and canonical `library/` references or `examples/`.
-2. Set a higher `version` in `plugins/alchemy-for-codex/plugin.json`. Use `0.2.0` for this identity change, then increase it for later releases. Preserve the marketplace name `useful-irrationality-local`.
+2. Set a higher `version` in `plugins/alchemy-for-agents/plugin.json`. Use `0.3.0` for this identity change, then increase it for later releases. Preserve the marketplace name `useful-irrationality-local`.
 3. From the repository root, rebuild and run the tests. On Windows, use `py` instead of `python` if needed.
 
 ```bash
@@ -56,7 +56,7 @@ python -m unittest discover -s tests -v
 5. Refresh the local installation and inspect the installed version.
 
 ```bash
-codex plugin add alchemy-for-codex@useful-irrationality-local --json
+codex plugin add alchemy-for-agents@useful-irrationality-local --json
 codex plugin list --marketplace useful-irrationality-local --json
 ```
 

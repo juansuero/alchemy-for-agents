@@ -1,8 +1,8 @@
-# Alchemy for Codex
+# Alchemy for Agents
 
-![Alchemy for Codex. Skills de IA independientes basadas en el libro Alchemy, de Rory Sutherland. Proyecto personal de Juan Suero.](assets/github-banner.jpg)
+![Alchemy for Agents. Skills de IA independientes basadas en el libro Alchemy, de Rory Sutherland. Proyecto personal de Juan Suero.](assets/github-banner.jpg)
 
-Un conjunto independiente de skills para Codex basado íntegramente en las ideas de *Alchemy* (2019), de Rory Sutherland.
+Un conjunto independiente de skills para agentes de IA basado íntegramente en las ideas de *Alchemy* (2019), de Rory Sutherland.
 
 Los seis flujos de trabajo, salvaguardas y ejemplos son aplicaciones propias de las ideas del libro. No reproducen su texto ni son un producto oficial de Rory Sutherland.
 

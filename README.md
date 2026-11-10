@@ -1,68 +1,122 @@
 # Alchemy for Agents
 
-![Alchemy for Agents. Independent AI skills based on Rory Sutherland's book Alchemy. A personal project by Juan Suero.](assets/github-banner.jpg)
+![Alchemy for Agents — independent AI skills based on Rory Sutherland's Alchemy](assets/github-banner.jpg)
 
-An independent agent toolkit based entirely on ideas in Rory Sutherland's *Alchemy* (2019).
+Six practical AI skills based on ideas from *Alchemy* by Rory Sutherland. Use them to reframe a problem, review an offer or experience, question a decision, and design a useful experiment.
 
-The six workflows, safeguards, and examples are my applications of the book's ideas. They are not the book's text or an official product by Rory Sutherland.
+Alchemy for Agents is an independent project by Juan Suero. It is not affiliated with or endorsed by Rory Sutherland or his publishers.
 
-Instructions are in English. Reviews follow your requested language. [Lee la presentación en español](README.es.md).
+## Why this exists
 
-## Choose a skill
+After reading *Alchemy*, I wanted a practical way to bring its ideas into everyday work. My reading notes became six workflows for AI agents: each turns a different kind of decision into questions, possible explanations, and next steps. The book is the project's conceptual source; the workflows, safeguards, and examples are my own applications.
 
-| Skill | Use it to |
-|---|---|
-| `reframe-brief` | Separate a requested solution from the problem and competing explanations. |
-| `audit-automation` | Examine useful functions and accountability before removing work. |
-| `review-offer` | Review scope, price explanation, positioning, and buyer risk. |
-| `review-experience` | Inspect onboarding, status messages, friction, and actual task completion. |
+The skills make room for less obvious explanations while distinguishing what the book argues from what is known about your situation and what still needs testing.
+
+## What the skills do
+
+| Skill | Use it when you want to… |
+| --- | --- |
+| `reframe-brief` | Separate the requested solution from the underlying problem. |
+| `audit-automation` | Examine what a process does before automating or removing a step. |
+| `review-offer` | Review an offer's scope, value, pricing explanation, and buyer risk. |
+| `review-experience` | Find friction and gaps in understanding across a user experience. |
 | `design-experiment` | Turn an idea into a bounded test with alternatives and decision rules. |
-| `review-decisions` | Review metrics, priorities, incentives, and lessons from results. |
+| `review-decisions` | Examine metrics, incentives, priorities, and lessons from outcomes. |
 
-Use the smallest relevant workflow. A conventional fix, keeping the current approach, or asking for missing evidence can be the right outcome.
-
-## Try it
-
-Follow [START_HERE.md](START_HERE.md) to preview a local installation, then select a skill in a fresh session. For example, attach a proposal and ask:
+Start with one relevant skill. For example, attach a proposal and ask:
 
 ```text
 Use review-offer to review this proposal. Separate facts from hypotheses,
-preserve the actual price and scope, and suggest only material improvements.
-Do not send or change anything.
+preserve the price and scope, and suggest material improvements. Do not send
+or change anything.
 ```
 
-The six skill folders can be installed locally in Codex. The portable plugin is in `plugins/alchemy-for-agents/`. See [installation and distribution](docs/INSTALL.md) for the separate plugin route. Enable one copy of each skill.
+The instructions are in English; ask for the response in any language. The skills advise and draft; your agent's permissions still govern its actions. The skills need no server, credentials, or MCP connection.
 
-## How the project works
+## Installation
 
-- `plugins/alchemy-for-agents/skills/` contains the six workflows.
-- `library/` contains the canonical reference notes. The build copies selected notes into each skill so it is self-contained.
-- `examples/` contains six fictional worked examples in Spanish.
-- `evals/` contains 30 evaluation inputs with explicit `not_run` status.
-- `tools/` and `tests/` contain dependency-free build, validation, packaging, and local installer tools.
-- [The project-context template](config/project-context.example.md) helps you supply private context separately.
+The package contains six **skill folders**. Installing them makes the workflows available to compatible agents; it does not create a native plugin listing in every agent. Each complete folder contains a `SKILL.md` and supporting references. Use one copy of each skill per agent to avoid duplicate discovery.
 
-The plugin needs no server, MCP connection, credentials, or runtime executable. Your agent's own model, tools, and permission settings still apply. The skills provide advice and drafts, not permission to act.
+### 1. Get the files
 
-## Develop and package
-
-Use Python 3.10 or later. Run these commands from the repository root:
+Clone the repository or download and extract its workspace archive. A private repository requires permission and authentication.
 
 ```bash
-python tools/build.py
-python tools/validate.py
-python -m unittest discover -s tests -v
-python tools/build.py --zip
+git clone https://github.com/juansuero/alchemy-for-agents.git
+cd alchemy-for-agents
 ```
 
-On Windows, use `py` if that is your Python launcher. On macOS or Linux, use `python3` where needed. Archives are written to `dist/` and excluded from Git.
+You need Python 3.10 or later for the installer. On Windows, replace `python3` with `py`. The installer previews changes by default, copies supporting files, and refuses to overwrite a different existing skill.
 
-Read [AGENTS.md](AGENTS.md) before editing. Change canonical notes and examples, then rebuild their generated copies. See [design](docs/DESIGN.md), [evaluation](docs/EVALUATION.md), and [validation status](VALIDATION.md).
+### 2. Choose your agent
 
-## Inspiration and license
+Run these commands **from the cloned repository**. Replace `/path/to/your-project` with the absolute path to an existing project. The first command previews; the second installs. Use only the pair for your agent.
 
-The ideas in *Alchemy* are the sole conceptual source for this toolkit. The workflows, safeguards, and fictional applications are my own adaptations. They distinguish supplied facts, book claims, hypotheses, and observed results.
+**Codex — project skills** ([official documentation](https://developers.openai.com/codex/skills)):
 
-This is an independent personal project with no affiliation or endorsement from Rory Sutherland, his publishers, or OpenAI. The book itself, its cover, and its illustrations are not included. The notes are not a substitute for the book or an independent research review.
+```bash
+python3 tools/install_codex_skills.py --project "/path/to/your-project"
+python3 tools/install_codex_skills.py --project "/path/to/your-project" --apply
+```
 
-Original project material is available under the [MIT license](LICENSE). That license does not grant rights to the book or other third-party material. Read [NOTICE.md](NOTICE.md) for attribution and [the source index](library/source-index.md) for reference IDs.
+For a user-wide install, omit `--project` to use `~/.agents/skills`. A separate local Codex plugin marketplace route is described in [the installation guide](docs/INSTALL.md).
+
+**Claude Code — project skills** ([official documentation](https://code.claude.com/docs/en/skills)):
+
+```bash
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.claude/skills"
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.claude/skills" --apply
+```
+
+For user-wide Claude Code skills, use `--target "~/.claude/skills"` instead.
+
+**OpenCode — project skills** ([official documentation](https://opencode.ai/docs/skills/)):
+
+```bash
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.opencode/skills"
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.opencode/skills" --apply
+```
+
+For user-wide OpenCode skills, use `--target "~/.config/opencode/skills"` instead. OpenCode also discovers compatible `.agents/skills` and `.claude/skills` locations.
+
+**Cursor — project skills** ([official documentation](https://cursor.com/help/customization/skills)):
+
+```bash
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.cursor/skills"
+python3 tools/install_codex_skills.py --target "/path/to/your-project/.cursor/skills" --apply
+```
+
+For user-wide Cursor skills, use `--target "~/.cursor/skills"` instead. Cursor also discovers `.agents/skills` and compatible Claude skill directories.
+
+### 3. Start a session
+
+Open your project in the agent and start a fresh session. Explicitly select or ask for `review-offer`, then try the example above. Claude Code and Cursor support `/review-offer`; Codex supports selecting the skill or using `$review-offer`. In OpenCode, ask the agent to use `review-offer`. Confirm that the agent actually loads the skill and its references; a plausible answer alone does not prove it did.
+
+**Cloud and remote agents:** files installed on your computer do not automatically appear in a remote environment. Make the skill folders available there using the host's supported mechanism. For example, Cursor can sync personal skills from `~/.cursor/skills` when skill sync for Cloud Agents is enabled; its `~/.agents/skills` folder is not synced that way. See [Cursor's cloud skill guidance](https://cursor.com/help/customization/skills) and the documentation for your host. Claude Code cloud sessions have their own [skill availability rules](https://code.claude.com/docs/en/skills#use-skills-in-cowork-and-cloud-sessions).
+
+These platforms document the standalone skill format, but this project has not been behaviorally tested in Claude Code, OpenCode, Cursor, or every cloud environment. See [validation status](VALIDATION.md).
+
+## How it is built
+
+- `plugins/alchemy-for-agents/skills/` contains the six self-contained skill folders.
+- `library/` holds canonical notes copied into the relevant skills at build time.
+- `examples/` contains fictional worked examples, currently in Spanish.
+- `evals/` contains 30 evaluation inputs that have not yet been run.
+- `tools/` and `tests/` contain the build, validator, packaging, and local installer.
+
+To modify the package, read [AGENTS.md](AGENTS.md), then run:
+
+```bash
+python3 tools/build.py
+python3 tools/validate.py
+python3 -m unittest discover -s tests -v
+python3 tools/build.py --zip
+```
+
+See [installation and updates](docs/INSTALL.md), [design](docs/DESIGN.md), and [evaluation](docs/EVALUATION.md).
+
+## Attribution and license
+
+This project includes brief attributed notes and original applications, not the book, its cover, or its illustrations. It is not a substitute for reading *Alchemy* or an independent review of its research.
+
+Original project material is available under the [MIT license](LICENSE). That license does not grant rights to the book or other third-party material. See [NOTICE.md](NOTICE.md) and the [source index](library/source-index.md).

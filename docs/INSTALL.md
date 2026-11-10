@@ -1,5 +1,7 @@
 # Installation, updates and distribution
 
+For standalone skills in Codex, Claude Code, OpenCode and Cursor, see the platform-specific steps in the [README](../README.md#installation). These are skill-folder installations; the marketplace plugin route below applies to Codex.
+
 Documentation checked against OpenAI's official pages on **22 October 2026**; account policies, permissions and surfaces can differ. References: [platform sources](PLATFORM_SOURCES.md). The package is a skills-only portable plugin, not a legacy ChatGPT HTTP plugin and not an MCP server.
 
 ## 1. Understand the two ZIPs

@@ -53,7 +53,7 @@ If the local source is not available in your installed surface, use Route A for 
 
 ## One first request
 ```text
-Usa review-offer para revisar el presupuesto adjunto. Responde en español de España. Señala solo problemas materiales, conserva los importes y el alcance, distingue evidencia de hipótesis y no cambies ni envíes nada.
+Use review-offer to review the attached proposal. Flag material issues, preserve the amounts and scope, distinguish evidence from hypotheses, and do not change or send anything.
 ```
 
 If no proposal is attached, the correct result is to ask for it—not invent a review. A harmless example is in `evals/fixtures/offer-es.md`.

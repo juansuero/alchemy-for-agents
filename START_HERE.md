@@ -1,4 +1,4 @@
-# Start here — Alchemy for Agents 0.3.0
+# Start here — Alchemy for Agents 0.4.1
 
 The workspace ZIP contains the editable toolkit, local marketplace, tests and installer. The plugin-only ZIP contains the runtime package with `plugin.json` at its root. You normally need **the workspace ZIP** to get started.
 
@@ -7,7 +7,7 @@ Nothing in this download has been installed in your account or computer. Choose 
 ## Route A — start using the six skills in Codex locally
 This is standalone skill installation, not a ChatGPT account plugin. It is the simplest local route and does not depend on a local marketplace appearing in your interface.
 
-1. Extract `alchemy-for-agents-workspace-v0.3.0.zip` into a working folder.
+1. Extract `alchemy-for-agents-workspace-v0.4.1.zip` into a working folder.
 2. Open a terminal inside its `alchemy-for-agents` folder.
 3. Run the validator and preview the copy operation.
 

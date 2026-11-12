@@ -1,0 +1,12 @@
+{
+  "name": "alchemy-for-agents",
+  "description": "Independent agent skills based on Rory Sutherland's Alchemy.",
+  "owner": { "name": "Juan Suero" },
+  "plugins": [
+    {
+      "name": "alchemy-for-agents",
+      "source": "./plugins/alchemy-for-agents",
+      "description": "Independent agent skills based on ideas from Rory Sutherland's Alchemy."
+    }
+  ]
+}

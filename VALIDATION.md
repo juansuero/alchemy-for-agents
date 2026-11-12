@@ -1,10 +1,10 @@
-# Validation status for version 0.3.0
+# Validation status for version 0.4.1
 
-On 10 November 2026, the structural validator and all 18 unit tests passed for version 0.3.0. Codex CLI installed version 0.3.0; visual icon display and behavioural evaluations remain unverified. The detailed checks below are historical results for version 0.1.1.
+On 12 November 2026, the structural validator and all 19 unit tests passed for version 0.4.1. Claude Code validated the 0.4.1 marketplace and plugin manifests, and previously installed version 0.4.0 from the local marketplace using an isolated configuration. Codex CLI installed and enabled 0.4.1 locally. These checks do not verify installation from GitHub, visual display, behavior in a model session, or Cursor marketplace import.
 
-The historical checks below were executed on 22 October 2026 against version 0.1.1 with Python 3.13.1 on Windows. They do not cover the 0.2.0 identity and packaging changes. The previous local installation result does not verify the renamed plugin.
+## Historical checks for version 0.1.1
 
-## Executed checks
+The following checks were executed on 22 October 2026 against version 0.1.1 with Python 3.13.1 on Windows. They are historical results.
 
 - Offline structural validator passes for 6 skills, 30 evaluation inputs, and 53 runtime files.
 - All 18 Python unit tests pass.
@@ -24,7 +24,7 @@ The test code is in `tests/test_package.py`. Machine-readable results are in `do
 
 The public candidate replaces the company-specific context with a generic template and uses fictional examples. The detailed source table of contents, working-copy line numbers, hashes, and size inventory are removed. Concise attributed reference notes remain.
 
-No source-book files, source-book artwork, credentials, or identifiable client records were found in the candidate. Original generated project artwork is included. This is a review of the available project files. The complete source book was not available for a word-for-word comparison, so this review does not establish exhaustive originality or legal clearance.
+No source-book files, original cover image, credentials, or identifiable client records were found in the candidate. Generated artwork visually inspired by the book cover is included; its distribution rights have not been cleared. This is a review of the available project files. The complete source book was not available for a word-for-word comparison, so this review does not establish exhaustive originality or legal clearance.
 
 MIT covers original project material. The license grants no rights to the book or other third-party material. Attribution and independence are stated in `NOTICE.md`.
 

@@ -1,13 +1,13 @@
 # Project artwork
 
-The project logo and banner were generated for Alchemy for Agents. The identity uses a charcoal open circle and a displaced terracotta square.
+The project icon and banner were generated using the supplied cover of Rory Sutherland's *Alchemy* as a visual reference. They depict a golden gnome against a pink background. Juan Suero created this independent project; he did not write the book. These assets do not imply affiliation with the author or publisher.
 
 | File | Format | Size | Use |
 |---|---|---|---|
-| [logo.png](logo.png) | Transparent PNG | 1254 by 1254 | Project symbol and plugin icon |
+| [logo.png](logo.png) | Opaque PNG | 1254 by 1254 | Project icon |
 | [github-banner.jpg](github-banner.jpg) | Opaque JPEG | 1280 by 640 | README header and GitHub social preview |
 
-The banner is about 99 KB. Its dimensions and file size meet [GitHub's social preview guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview).
+The banner is 1280 by 640 pixels and approximately 107 KB.
 
 Both READMEs reference the banner. To set the repository link preview, open the repository's **Settings**, find **Social preview**, choose **Edit**, and upload `github-banner.jpg`. Committing the image does not set this repository option automatically.
 

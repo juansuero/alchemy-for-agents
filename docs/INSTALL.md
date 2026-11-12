@@ -1,6 +1,6 @@
 # Installation, updates and distribution
 
-For standalone skills in Codex, Claude Code, OpenCode and Cursor, see the platform-specific steps in the [README](../README.md#installation). These are skill-folder installations; the marketplace plugin route below applies to Codex.
+For Git-backed marketplaces and standalone skills in Codex, Claude Code, OpenCode and Cursor, see the [agent installation guide](../INSTALL_FOR_AGENTS.md). The local marketplace route below applies to Codex.
 
 Documentation checked against OpenAI's official pages on **22 October 2026**; account policies, permissions and surfaces can differ. References: [platform sources](PLATFORM_SOURCES.md). The package is a skills-only portable plugin, not a legacy ChatGPT HTTP plugin and not an MCP server.
 
@@ -28,7 +28,7 @@ Use the local source in the ChatGPT desktop app's Plugins Directory to install/t
 
 For a trusted project, the documented project-enabled setting is the following. Merge it only into the appropriate existing `.codex/config.toml`; do not replace your configuration:
 ```toml
-[plugins."alchemy-for-agents@useful-irrationality-local"]
+[plugins."alchemy-for-agents@alchemy-for-agents"]
 enabled = true
 ```
 This is optional configuration guidance, not an action taken by this package. Do not use it to bypass workspace installation policy.
@@ -46,7 +46,7 @@ Plugin Creator can assist with packaging/import in supported environments, but t
 The installed local plugin uses a cached copy. Editing this repository or pushing to GitHub does not update that installed copy.
 
 1. Edit the source SKILL.md files and canonical `library/` references or `examples/`.
-2. Set a higher `version` in `plugins/alchemy-for-agents/plugin.json`. Use `0.3.0` for this identity change, then increase it for later releases. Preserve the marketplace name `useful-irrationality-local`.
+2. Set a higher `version` in `plugins/alchemy-for-agents/plugin.json` and the Claude manifest `plugins/alchemy-for-agents/.claude-plugin/plugin.json`. Keep the marketplace and plugin identifiers stable.
 3. From the repository root, rebuild and run the tests. On Windows, use `py` instead of `python` if needed.
 
 ```bash
@@ -58,8 +58,8 @@ python -m unittest discover -s tests -v
 5. Refresh the local installation and inspect the installed version.
 
 ```bash
-codex plugin add alchemy-for-agents@useful-irrationality-local --json
-codex plugin list --marketplace useful-irrationality-local --json
+codex plugin add alchemy-for-agents@alchemy-for-agents --json
+codex plugin list --marketplace alchemy-for-agents --json
 ```
 
 6. Restart Codex if the new version has not appeared, then test the affected skill in a new conversation.

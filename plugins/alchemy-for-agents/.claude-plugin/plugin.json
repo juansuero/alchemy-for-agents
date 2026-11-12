@@ -1,0 +1,8 @@
+{
+  "name": "alchemy-for-agents",
+  "version": "0.4.1",
+  "description": "Independent agent skills based on ideas from Rory Sutherland's Alchemy.",
+  "author": { "name": "Juan Suero" },
+  "repository": "https://github.com/juansuero/alchemy-for-agents",
+  "license": "MIT"
+}

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.1 - 2026-11-12
+
+- Update the icon and banner with visuals inspired by the cover of Rory Sutherland's Alchemy.
+- Clarify book authorship, project authorship, and independent status.
+
+## 0.4.0 - 2026-11-12
+
+- Add Claude Code and Cursor marketplace manifests for the existing six-skill plugin.
+- Document native marketplace installation and retain standalone skill installation for other hosts.
+- Rename the Codex marketplace identifier to alchemy-for-agents.
+
 ## 0.3.0 - 2026-11-10
 
 - Rename the project and plugin to Alchemy for Agents.

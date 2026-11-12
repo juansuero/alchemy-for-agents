@@ -1,5 +1,8 @@
 {
-  "name": "useful-irrationality-local",
+  "name": "alchemy-for-agents",
+  "interface": {
+    "displayName": "Alchemy for Agents"
+  },
   "plugins": [
     {
       "name": "alchemy-for-agents",

@@ -13,6 +13,18 @@ from build import build,make_archives
 from install_codex_skills import install,fingerprint
 
 class PackageTests(unittest.TestCase):
+    def test_marketplace_manifests_reject_drift(self):
+        with tempfile.TemporaryDirectory() as t:
+            copy=Path(t)/'workspace';shutil.copytree(ROOT,copy,ignore=shutil.ignore_patterns('dist','__pycache__'))
+            claude=copy/'plugins/alchemy-for-agents/.claude-plugin/plugin.json'
+            data=json.loads(claude.read_text(encoding='utf-8'));data['version']='9.9.9'
+            claude.write_text(json.dumps(data),encoding='utf-8')
+            self.assertIn('Claude plugin identity/version mismatch',validate(copy)['errors'])
+            claude.write_bytes((ROOT/'plugins/alchemy-for-agents/.claude-plugin/plugin.json').read_bytes())
+            cursor=copy/'.cursor-plugin/marketplace.json'
+            data=json.loads(cursor.read_text(encoding='utf-8'));data['plugins'][0]['source']='wrong'
+            cursor.write_text(json.dumps(data),encoding='utf-8')
+            self.assertIn('Cursor marketplace source mismatch',validate(copy)['errors'])
     def test_01_structural_validation(self):
         result=validate(ROOT);self.assertTrue(result['ok'],result['errors'])
     def test_02_exact_six_workflows(self):

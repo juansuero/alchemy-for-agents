@@ -2,7 +2,7 @@
 
 ![Alchemy for Agents — independent AI skills based on Rory Sutherland's Alchemy](assets/github-banner.jpg)
 
-Six practical AI skills based on ideas from *Alchemy* by Rory Sutherland. Use them to reframe a problem, review an offer or experience, question a decision, and design a useful experiment.
+*Alchemy* is a book written by **Rory Sutherland**. Alchemy for Agents is a separate project created by **Juan Suero**: six practical AI skills based on ideas from the book. Use them to reframe a problem, review an offer or experience, question a decision, and design a useful experiment.
 
 Alchemy for Agents is an independent project by Juan Suero. It is not affiliated with or endorsed by Rory Sutherland or his publishers.
 
@@ -33,68 +33,37 @@ or change anything.
 
 The instructions are in English; ask for the response in any language. The skills advise and draft; your agent's permissions still govern its actions. The skills need no server, credentials, or MCP connection.
 
-## Installation
+## Install with your agent
 
-The package contains six **skill folders**. Installing them makes the workflows available to compatible agents; it does not create a native plugin listing in every agent. Each complete folder contains a `SKILL.md` and supporting references. Use one copy of each skill per agent to avoid duplicate discovery.
+Copy this message into your AI agent:
 
-### 1. Get the files
-
-Clone the repository or download and extract its workspace archive. A private repository requires permission and authentication.
-
-```bash
-git clone https://github.com/juansuero/alchemy-for-agents.git
-cd alchemy-for-agents
+```text
+Read https://github.com/juansuero/alchemy-for-agents/blob/main/INSTALL_FOR_AGENTS.md
+and install Alchemy for Agents in my current environment. Identify the
+native marketplace installation method if available, or a supported skills
+installation otherwise. Tell me what you installed and whether you could
+verify that the skills are available.
 ```
 
-You need Python 3.10 or later for the installer. On Windows, replace `python3` with `py`. The installer previews changes by default, copies supporting files, and refuses to overwrite a different existing skill.
+The [agent installation guide](INSTALL_FOR_AGENTS.md) covers Codex, Claude Code, OpenCode and Cursor, plus how to approach other hosts and cloud environments. Your agent will choose a supported method for its environment and ask when the destination or host is unclear.
 
-### 2. Choose your agent
-
-Run these commands **from the cloned repository**. Replace `/path/to/your-project` with the absolute path to an existing project. The first command previews; the second installs. Use only the pair for your agent.
-
-**Codex — project skills** ([official documentation](https://developers.openai.com/codex/skills)):
+Codex and Claude Code can add this repository as a plugin marketplace. These examples use the hosts' default scope, which may be user-wide. For example, in a terminal:
 
 ```bash
-python3 tools/install_codex_skills.py --project "/path/to/your-project"
-python3 tools/install_codex_skills.py --project "/path/to/your-project" --apply
+# Codex
+codex plugin marketplace add juansuero/alchemy-for-agents
+codex plugin add alchemy-for-agents@alchemy-for-agents
+
+# Claude Code
+claude plugin marketplace add juansuero/alchemy-for-agents
+claude plugin install alchemy-for-agents@alchemy-for-agents
 ```
 
-For a user-wide install, omit `--project` to use `~/.agents/skills`. A separate local Codex plugin marketplace route is described in [the installation guide](docs/INSTALL.md).
+Cursor can import a repository marketplace where the feature is available. OpenCode uses a different plugin system; the guide explains the standalone skill route. Native installation depends on access to this repository and the host's current capabilities.
 
-**Claude Code — project skills** ([official documentation](https://code.claude.com/docs/en/skills)):
+A private repository is accessible only to people or agents with permission. If your agent cannot open the link, give it access through your usual GitHub setup or provide the repository files.
 
-```bash
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.claude/skills"
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.claude/skills" --apply
-```
-
-For user-wide Claude Code skills, use `--target "~/.claude/skills"` instead.
-
-**OpenCode — project skills** ([official documentation](https://opencode.ai/docs/skills/)):
-
-```bash
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.opencode/skills"
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.opencode/skills" --apply
-```
-
-For user-wide OpenCode skills, use `--target "~/.config/opencode/skills"` instead. OpenCode also discovers compatible `.agents/skills` and `.claude/skills` locations.
-
-**Cursor — project skills** ([official documentation](https://cursor.com/help/customization/skills)):
-
-```bash
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.cursor/skills"
-python3 tools/install_codex_skills.py --target "/path/to/your-project/.cursor/skills" --apply
-```
-
-For user-wide Cursor skills, use `--target "~/.cursor/skills"` instead. Cursor also discovers `.agents/skills` and compatible Claude skill directories.
-
-### 3. Start a session
-
-Open your project in the agent and start a fresh session. Explicitly select or ask for `review-offer`, then try the example above. Claude Code and Cursor support `/review-offer`; Codex supports selecting the skill or using `$review-offer`. In OpenCode, ask the agent to use `review-offer`. Confirm that the agent actually loads the skill and its references; a plausible answer alone does not prove it did.
-
-**Cloud and remote agents:** files installed on your computer do not automatically appear in a remote environment. Make the skill folders available there using the host's supported mechanism. For example, Cursor can sync personal skills from `~/.cursor/skills` when skill sync for Cloud Agents is enabled; its `~/.agents/skills` folder is not synced that way. See [Cursor's cloud skill guidance](https://cursor.com/help/customization/skills) and the documentation for your host. Claude Code cloud sessions have their own [skill availability rules](https://code.claude.com/docs/en/skills#use-skills-in-cowork-and-cloud-sessions).
-
-These platforms document the standalone skill format, but this project has not been behaviorally tested in Claude Code, OpenCode, Cursor, or every cloud environment. See [validation status](VALIDATION.md).
+The package provides six standalone skill folders. A skill installation does not necessarily create a native plugin listing. Installation and discovery have not yet been behaviorally verified on every host; see [validation status](VALIDATION.md).
 
 ## How it is built
 
@@ -117,6 +86,6 @@ See [installation and updates](docs/INSTALL.md), [design](docs/DESIGN.md), and [
 
 ## Attribution and license
 
-This project includes brief attributed notes and original applications, not the book, its cover, or its illustrations. It is not a substitute for reading *Alchemy* or an independent review of its research.
+This project includes brief attributed notes and original applications, not the book or its original cover artwork. Its generated icon and banner are visually inspired by the supplied book cover. It is not a substitute for reading *Alchemy* or an independent review of its research.
 
 Original project material is available under the [MIT license](LICENSE). That license does not grant rights to the book or other third-party material. See [NOTICE.md](NOTICE.md) and the [source index](library/source-index.md).

@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-10",
+  "date": "2026-11-12",
   "structural": {
     "ok": true,
     "errors": [],
@@ -8,12 +8,12 @@
     ],
     "skills": 6,
     "evaluation_cases": 30,
-    "runtime_files": 53,
-    "version": "0.3.0"
+    "runtime_files": 54,
+    "version": "0.4.1"
   },
   "unit_tests": {
-    "run": 18,
-    "passed": 18,
+    "run": 19,
+    "passed": 19,
     "failed": 0,
     "environment": {
       "python": "3.13.1",
@@ -22,7 +22,11 @@
   },
   "behavioural_evaluations": "not_run",
   "user_host_installation": "local_codex_verified",
-  "installed_version": "0.3.0",
+  "installed_version": "0.4.1",
   "codex_icon_display": "not_verified",
-  "official_import_validation": "not_run"
+  "official_import_validation": "not_run",
+  "claude_marketplace_validation": "passed",
+  "claude_local_isolated_install": "passed_for_0.4.0",
+  "git_marketplace_install": "not_run",
+  "cursor_marketplace_import": "not_run"
 }

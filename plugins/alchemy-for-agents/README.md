@@ -1,5 +1,5 @@
 # Alchemy for Agents — runtime plugin
-Version 0.3.0. Six independent agent workflows based entirely on ideas from Rory Sutherland's *Alchemy*; workflows and examples are original applications, not the book text:
+Version 0.4.1. Six independent agent workflows based entirely on ideas from Rory Sutherland's *Alchemy*; workflows and examples are original applications, not the book text:
 
 | Skill | Purpose |
 |---|---|
